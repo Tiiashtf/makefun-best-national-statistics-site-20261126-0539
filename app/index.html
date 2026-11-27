@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — National Statistics of Indonesia</title>
+<meta name="description" content="NusaStat publishes Indonesia's headline national statistics: population, economy, health, education and the provinces, with the source and year behind every figure.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c98a12'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='bold' text-anchor='middle' fill='%23231800'%3ENS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">NS</span>
+      <span class="brand-text"><strong>NusaStat</strong><small>Statistik Nasional Indonesia</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="overview">Overview</a>
+      <a href="#/population" data-nav="population">Population</a>
+      <a href="#/economy" data-nav="economy">Economy</a>
+      <a href="#/people" data-nav="people">People</a>
+      <a href="#/regions" data-nav="regions">Regions</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+    </nav>
+    <p class="release">Latest release: <strong>December 2024 bulletin</strong> · Data to 2024</p>
+  </div>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>NusaStat</strong> — an independent national statistics site. Figures are drawn from the
+    publications listed on the <a href="#/sources">Sources</a> page; every figure on this site names
+    its source and year. Figures are rounded; see the methodology note on each page.</p>
+    <p class="fineprint">Built from public statistics. NusaStat is not affiliated with Statistics Indonesia (BPS)
+    or any government body. Last updated 12 December 2024.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
